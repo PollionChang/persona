@@ -1,7 +1,7 @@
 # Documentation
 
 [Super rules](SUPER_RULES.md) are the highest-priority repository rules. Read them before acting; changes to that
-file require explicit approval from administrator `chyroc` in a GitHub issue before editing or opening a linked PR.
+file require explicit approval from the fork owner `PollionChang` in a GitHub issue before editing or opening a linked PR.
 
 Start with [Getting started](operations/getting-started.md), [configuration](operations/config.md),
 and the [architecture overview](architecture/overview.md). For detail, see the

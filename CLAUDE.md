@@ -1,4 +1,17 @@
 # CLAUDE.md
+## This repository is a fork
+
+`PollionChang/persona` is a fork of `nwverse/persona`, developed separately and not merged back (fork point `f6bc69a742`).
+
+- Issues, branches and PRs live in this fork: run `gh repo set-default PollionChang/persona` in every clone. Never push to,
+  open issues or PRs in, or comment on `nwverse/persona`, and do not request reviews from or mention its maintainers.
+- The fork owner `PollionChang` takes every role these docs give the upstream administrator or the Core owners in
+  `.github/CODEOWNERS`: Core changes still carry the `core-change` label and its section, and the fork owner reviews them.
+- `#N` in text from before the fork point refers to `nwverse/persona`; new text cites fork items as `PollionChang/persona#N`.
+- GitHub Actions are off: the upstream release workflows, release PRs and scheduled releases do not run here. The fork
+  owner builds and publishes the hub with their own release scripts. Upstream fixes arrive only as chosen cherry-picks.
+- This fork is public: every public-repository rule below still applies.
+
 ## Product positioning: an Agent product for everyone
 
 Persona is an Agent product for everyone, not a tool built only for software developers.
